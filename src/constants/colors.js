@@ -1,0 +1,16 @@
+export const COLORS = {
+  background: '#0D0D0D',
+  surface: '#1A1A1A',
+  border: '#2A2A2A',
+  primary: '#1D9E75',
+  primaryLight: '#1D9E7520',
+  streakOrange: '#FF9500',
+  amber: '#EF9F27',
+  red: '#E24B4A',
+  textPrimary: '#FFFFFF',
+  textSecondary: '#8A8A8A',
+  textTertiary: '#4A4A4A',
+  checkinComplete: '#1D9E75',
+  checkinActive: '#1D9E7580',
+  checkinEmpty: '#2A2A2A',
+};

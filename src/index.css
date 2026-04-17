@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root {
+  --bg: #0D0D0D;
+  --surface: #1A1A1A;
+  --border: #2A2A2A;
+  --primary: #1D9E75;
+  --primary-light: #1D9E7520;
+  --streak: #FF9500;
+  --amber: #EF9F27;
+  --text-primary: #FFFFFF;
+  --text-secondary: #8A8A8A;
+  --text-tertiary: #4A4A4A;
+}
+
+body {
+  background-color: #121212;
+  color: #FFFFFF;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.mobile-glow {
+  box-shadow: 0 40px 100px rgba(0,0,0,0.8);
+}
